@@ -1,5 +1,6 @@
 line-length = 100
 target-version = "py{{ cookiecutter.python_version | replace('.', '') }}"
+preview = true
 
 extend-exclude = [
     "**/.venv",
