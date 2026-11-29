@@ -36,6 +36,8 @@ You will be prompted for:
 
 ```text
 <project_slug>/
+├── .agents/
+│   └── skills/             # add project skills here
 ├── .env.example
 ├── .gitignore
 ├── .markdownlint.json
