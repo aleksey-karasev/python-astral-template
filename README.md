@@ -38,12 +38,12 @@ You will be prompted for:
 <project_slug>/
 ├── .env.example
 ├── .gitignore
+├── .markdownlint.json
 ├── .pre-commit-config.yaml  # only when pre-commit is enabled
 ├── .python-version          # pins the chosen Python version
+├── AGENTS.md                # setup and checks for coding agents
 ├── LICENSE                  # MIT, filled with author + current year
-├── CLAUDE.md
 ├── README.md
-├── markdownlint.json
 ├── pyproject.toml           # uv-managed; ruff (+ ty, pre-commit if enabled) in the dev group
 ├── ruff.toml
 ├── taplo.toml               # TOML formatting; only when pre-commit is enabled
@@ -53,3 +53,5 @@ You will be prompted for:
 The generator also runs `git init`, `uv venv`, and — when pre-commit is enabled and the
 `pre-commit` binary is on `PATH` — `pre-commit install`. Each step is optional: a missing
 tool prints a hint instead of failing the generation.
+
+To verify changes to this template, see the [template-checking skill](.agents/skills/check-template/SKILL.md).
